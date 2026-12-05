@@ -59,6 +59,19 @@ flowchart LR
 - **Supply chain controls:** pinned dependencies and images, SBOM generation, image scanning, signed images and provenance attestations.
 - **Operations:** written SLO, RPO and RTO targets, point-in-time recovery for the database, incident runbooks and an Architecture Decision Record (ADR) log.
 
+## Source code and reviewer quick starts
+
+The code is public. Each repository has a **Reviewer quick start** section that runs on a laptop without the Proxmox, OpenBao, Keycloak or Cloudflare infrastructure, and marks what requires real infrastructure.
+
+| Repository | What it is | What a reviewer can run locally |
+| --- | --- | --- |
+| [homelab-orchestrator](https://github.com/bozsikarmand/homelab-orchestrator#reviewer-quick-start) | API, web UI, job workers, service catalog | All Vitest suites (about 1,650 cases), typecheck and lint; a Docker demo stack with stubbed Proxmox and OpenBao and a seeded demo admin; migration parity; deploy-chain dry run; OpenTofu validate; Playwright end-to-end tests against the stubs |
+| [homelab-core](https://github.com/bozsikarmand/homelab-core#reviewer-quick-start) | Shared OpenTofu modules, cloud-init and provisioner scripts | Python unit tests for the provisioners (about 330 cases), OpenTofu fmt and validate, script lint |
+| [homelab-docs](https://github.com/bozsikarmand/homelab-docs#reviewer-quick-start) | User and operations guide (VitePress, English and Hungarian) | Site build with dead-link check |
+| homelab-architecture (this repository) | Design documentation | The publication gate: `python3 scripts/publish-gate.py` |
+
+Not runnable without real infrastructure: deploying services (Proxmox API, OpenTofu apply, SSH), production secret handling in OpenBao, Keycloak sign-in, Cloudflare DNS and tunnels, and the container build, signing and scanning jobs that run on self-hosted GitLab runners. The public repositories mirror the GitLab originals; GitHub Actions runs the infrastructure-free checks listed above.
+
 ## Documentation
 
 - [Architecture](docs/architecture.md): components and how they communicate
@@ -73,4 +86,4 @@ Before every publication `scripts/publish-gate.py` checks all files for IP addre
 
 Documentation license: [CC BY 4.0](LICENSE).
 
-Built with AI assistance (Claude Code); I designed the architecture and reviewed every change. The source code is private; this repository documents the design only.
+Built with AI assistance (Claude Code); I designed the architecture and reviewed every change. This repository documents the design; the code is in the repositories listed above.

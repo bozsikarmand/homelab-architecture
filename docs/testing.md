@@ -20,7 +20,7 @@ Current coverage thresholds:
 
 ## Measured test counts
 
-All counts were measured on the private source tree, excluding `node_modules`.
+All counts were measured on the source tree, excluding `node_modules`. The suites a reviewer can run locally are listed in the README.
 
 ### Test files by type
 
