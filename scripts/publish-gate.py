@@ -43,7 +43,7 @@ PATTERNS = {
 }
 # Public references that are allowed by design.
 ALLOW = {
-    "domain": {"creativecommons.org", "modelcontextprotocol.io", "mermaid.js.org", "github.com", "gitlab.com"},
+    "domain": {"creativecommons.org", "modelcontextprotocol.io", "mermaid.js.org", "github.com", "gitlab.com", "readme.hu"},
     "env var": {"CC_BY", "README_HU"},
 }
 
