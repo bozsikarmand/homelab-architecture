@@ -109,12 +109,12 @@ python3 scripts/publish-gate.py ../homelab-core ...  # plus the deny list from t
 docs/                     design documents (see Documentation)
 scripts/publish-gate.py   publication gate
 .github/workflows/        CI for the publication gate
-LICENSE                   CC BY 4.0 for the documentation
+LICENSE                   all rights reserved
 ```
 
 ## Licence
 
-The documentation and diagrams are licensed under [CC BY 4.0](LICENSE). The licence covers the documentation only; the source code of the system is private and is not licensed by this repository.
+All rights reserved ([LICENSE](LICENSE)). The documentation and diagrams are published for reference and review; copying or reuse needs the author's written consent. The source code of the system is private. Copies obtained before 11 December 2026 remain under CC BY 4.0, the licence they were published with.
 
 ## Author
 

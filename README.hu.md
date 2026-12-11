@@ -109,12 +109,12 @@ A `.github/workflows/publish-gate.yml` az általános ellenőrzést futtatja min
 docs/                     tervdokumentumok (lásd Dokumentáció)
 scripts/publish-gate.py   publikációs kapu
 .github/workflows/        CI a publikációs kapuhoz
-LICENSE                   CC BY 4.0 a dokumentációra
+LICENSE                   minden jog fenntartva
 ```
 
 ## Licenc
 
-A dokumentáció és az ábrák [CC BY 4.0](LICENSE) licenc alatt állnak. A licenc csak a dokumentációra vonatkozik; a rendszer forráskódja privát, és erre a repository nem ad licencet.
+Minden jog fenntartva ([LICENSE](LICENSE)). A dokumentáció és az ábrák megtekintésre és véleményezésre nyilvánosak; másolásukhoz vagy felhasználásukhoz a szerző írásos engedélye szükséges. A rendszer forráskódja privát. A 2026. december 11. előtt letöltött példányokra továbbra is a közzétételkori CC BY 4.0 licenc vonatkozik.
 
 ## Szerző
 
