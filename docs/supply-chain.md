@@ -1,3 +1,5 @@
+**English** · [Magyar](supply-chain.hu.md)
+
 # Supply Chain: CI Pipeline
 
 CI runs on a self-hosted GitLab instance with self-hosted runners. The GitHub repository is a mirror. This document lists the pipeline stages and jobs as they exist in the pipeline definition.

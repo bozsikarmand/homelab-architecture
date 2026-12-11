@@ -1,3 +1,5 @@
+**English** · [Magyar](architecture.hu.md)
+
 # Architecture
 
 This document describes the components of the orchestrator and how they communicate. It covers the supported production baseline and the high-availability overlay.

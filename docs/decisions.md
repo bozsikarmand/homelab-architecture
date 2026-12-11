@@ -1,3 +1,5 @@
+**English** · [Magyar](decisions.hu.md)
+
 # Architecture Decisions
 
 The project keeps Architecture Decision Records (ADRs). Each section below summarises one ADR in three parts. Status values follow the ADR log.

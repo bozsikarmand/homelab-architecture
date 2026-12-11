@@ -1,3 +1,5 @@
+**English** · [Magyar](testing.hu.md)
+
 # Testing
 
 ## Strategy

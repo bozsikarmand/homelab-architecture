@@ -67,15 +67,13 @@ flowchart LR
 
 ## Dokumentáció
 
-A dokumentumok angol nyelvűek.
-
-- [Architecture](docs/architecture.md): komponensek és kommunikációjuk
-- [Provisioning](docs/provisioning.md): hogyan jön létre egy szolgáltatáspéldány
-- [Secrets](docs/secrets.md): tárolási, hozzáférési és kulcscsere-modell
-- [Supply chain](docs/supply-chain.md): a CI pipeline
-- [Decisions](docs/decisions.md): az ADR-ek összefoglalója (ADR-001–ADR-006)
-- [Operations](docs/operations.md): SLO-k, mentés, HA és incidenskezelés
-- [Testing](docs/testing.md): tesztstratégia és mért tesztszámok
+- [Architektúra](docs/architecture.hu.md): komponensek és kommunikációjuk
+- [Provisioning](docs/provisioning.hu.md): hogyan jön létre egy szolgáltatáspéldány
+- [Titkok](docs/secrets.hu.md): tárolási, hozzáférési és kulcscsere-modell
+- [Ellátási lánc](docs/supply-chain.hu.md): a CI pipeline
+- [Döntések](docs/decisions.hu.md): az ADR-ek összefoglalója (ADR-001–ADR-006)
+- [Üzemeltetés](docs/operations.hu.md): SLO-k, mentés, HA és incidenskezelés
+- [Tesztelés](docs/testing.hu.md): tesztstratégia és mért tesztszámok
 
 ## Forráskód és gyorsindítás bírálóknak
 

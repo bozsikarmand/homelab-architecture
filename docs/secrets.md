@@ -1,3 +1,5 @@
+**English** · [Magyar](secrets.hu.md)
+
 # Secrets: Storage and Rotation
 
 This document describes where secrets live, who can read them and how they are rotated. Sources are ADR-002 (secret storage), ADR-006 (instance secret bootstrap, proposed) and the project's secret handling rules.

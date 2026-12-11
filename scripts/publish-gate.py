@@ -46,6 +46,8 @@ ALLOW = {
     "domain": {"creativecommons.org", "modelcontextprotocol.io", "mermaid.js.org", "github.com", "gitlab.com", "readme.hu"},
     "env var": {"CC_BY", "README_HU"},
 }
+# Links to the Hungarian translations (X.hu.md) look like ".hu" domains.
+ALLOW["domain"] |= {p.stem.lower() for p in ROOT.rglob("*.hu.md")}
 
 
 def files() -> list[Path]:

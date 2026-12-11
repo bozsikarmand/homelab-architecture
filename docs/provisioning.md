@@ -1,3 +1,5 @@
+**English** · [Magyar](provisioning.hu.md)
+
 # Instance Provisioning
 
 This document covers three levels of provisioning:

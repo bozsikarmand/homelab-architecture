@@ -1,3 +1,5 @@
+**English** · [Magyar](operations.hu.md)
+
 # Operations
 
 A summary of the operational model: targets, backups, recovery, high availability and incident response.
